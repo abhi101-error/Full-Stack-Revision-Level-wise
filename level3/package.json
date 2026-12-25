@@ -1,0 +1,15 @@
+{
+  "name": "level3",
+  "version": "1.0.0",
+  "description": "This include up to level 3 like middleware , req.param , req.quary",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+  },
+  "author": "Abhishek pal",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
